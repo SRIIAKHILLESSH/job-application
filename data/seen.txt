@@ -10433,3 +10433,5 @@ robotics technologies|business analyst with .net and azure devops
 robotics technologies|senior fullstack python engineer
 torentify|python developer - remote
 us federal communications commission|it specialist (systems and cloud engineer)
+6b97cd612c7d
+amazon web services (aws)|data engineer, deal intelligence & automation, aws gdsp
