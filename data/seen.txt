@@ -10447,3 +10447,111 @@ ce56a2b0a4a6
 goldman sachs|asset & wealth management-data engineer-associate-richardson
 rite code technologies|senior data engineer
 together ai|gtm data analytics engineer
+01fe3149437e
+04506117bb40
+070924547acd
+076cb154ab9c
+07b4a25cda07
+088ee2c56555
+08c5eb2ae764
+1595c5bd1803
+19b52cdbf1aa
+1b1589d8bdc2
+1e355498a5b1
+232e39e79e4b
+386de95aa369
+3d30bd5a3cdc
+3eeb7c7e6b3e
+43316efb183f
+4950adbe3afd
+53166fc61b81
+554ae845fddf
+5a87d3db5a3a
+654dd11a6d68
+6a8d1d71c4c9
+6f15489606bf
+6f17332f1624
+73bb7dd75716
+73c92d7ea916
+7772ebb4a142
+77be04857b9b
+7e1a899ba292
+87001fea3ba4
+87386710bea1
+940ec5a85c72
+944a9d51a820
+948082f57c11
+95c7d9787c31
+969201594597
+97717a010bd3
+9ec8a58cdc0e
+a4fd9f226982
+a6685a58d03b
+ac4af8139981
+amazon web services|software development engineer, aws analytics engineering
+amazon.com|data engineer ii, ww amazon stores finance
+amazon.com|data engineer, prime video partner experience
+bbb242c589c4
+bd533b409e5d
+bestgate engineering|cleared devops engineer – kubernetes operations
+bestgate engineering|cleared junior devops engineer – operations support
+c0417b2dda72
+c083b9ea57aa
+c2919e2880bf
+c9c05b638f4e
+careersnest|aws cloud infrastructure engineer, python
+carvana|senior data engineer
+cb35f2846f1c
+cde2ea17e755
+cgi|data engineer - databricks - local to pittsburgh, pa
+chime|senior software engineer, data platform
+clickhouse|senior software engineer - cloud infrastructure
+cmt services inc|devops engineer
+cognizant|cloud data engineer
+compest solutions india private limited|sre devops engineer (splunk core certified power user)
+concept plus|mid-level devops engineer
+creative information technology india|devops engineer - onsite - baltimore, md
+d33ca514d865
+db17fb8d840e
+def974a4401e
+e-infosol llc|cloud engineer (gcp) - scor 55
+e66153c8cdc5
+eapps tech llc dba magicforce|gcp devops engineer
+easysoftgroup|mlops / devops engineer – ai infrastructure
+egb systems & solutions inc|senior cloud engineer
+elastic|site reliability engineer - platform infrastructure
+environmental and safety solutions, inc.|data engineer (microsoft fabric and databricks) (ess-499)
+esimplicity|senior data engineer
+fa9ebd73e774
+fidelity investments|data engineer
+gridiron it|etl developer sme
+gsr|aws devops engineer
+hard rock international|devops engineer ii
+hashicorp|authmind - senior devops engineer
+intezra, inc.|senior software engineer — devops & ai platform
+iris software inc.|aws cloud engineer
+leidos|apache nifi engineer/data integration engineer
+leidos|apache nifi/data integration engineer
+mativ|senior bi data engineer
+mclaurin aerospace|data engineer
+med-metrix|senior data engineer
+mondrian alpha|senior data engineer – build a greenfield data lakehouse at a premier nyc investment fund
+navy federal credit union|senior data engineer
+nerdio|senior devops engineer
+new balance|senior data & ai platform engineer
+opiniion|senior site reliability engineer
+pantheon inc.|palantir data engineer
+peraton|data engineer
+perficient|sr. full stack python developer
+referment|senior cloud engineer | hedge fund (ea499fa)
+robotics technologies|senior azure devops engineer
+robotics technologies|sr. azure databricks engineer
+sign in solution|senior cloud engineer
+solventum|data engineer
+stanford university|data engineer (software developer 2)
+state of nebraska|senior data engineer
+suncoast credit union|platform engineer
+superworq|cloud engineer - remote
+themis insight|splunk software engineer (devops)
+unitedhealthcare|cloud data engineer - ai & analytics platforms - remote
+wiz soluções|devops engineer (nyc)
