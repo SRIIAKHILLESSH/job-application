@@ -10801,3 +10801,85 @@ usa infotech|python developer (azure etl) - remote
 ust|data engineer – data/etl
 visual comfort & co|data engineer ii
 worldengine ai|software engineer, robotics data platform
+06231c5b8217
+06fbdb8b413d
+1111c7645cb2
+160e76eb9930
+1af980110056
+1d6f35375ba5
+29b8780966c1
+3684016ab5d2
+3f33c6952ab0
+4963b2821634
+5a0302971ce0
+64231410d975
+6a76af171d05
+6c14395cf085
+7030f3df6604
+76ef07f2a037
+797457b72ccd
+7e01be9c8bb4
+8db4f88a09d7
+91cce793d6f5
+9540795baba8
+a94bb72d184f
+ac0553cc0e09
+ad77f572ee31
+agero, inc.|senior devops engineer
+aivanta tech inc|python developer
+ancestry|sr. data engineer
+b5dffd11c2f5
+b701da034218
+bb0b0ad3e3a2
+bbea136db483
+bd4fd3b8863e
+bf336e2b7b83
+c17a6ef99aef
+c778ff83bef1
+cianbro|oracle cloud infrastructure platform engineer
+cirruslabs|platform engineer
+cleared2hire|devops engineer
+cloud destinations|on-prem kubernetes platform engineer
+cmt services|devops engineer
+de4137f9134b
+defe4c530c52
+e14281b08b70
+e168d6f18935
+e22d3947e8de
+ea312c2ea751
+ec8dbf4dacc4
+eisneramper|senior devops engineer
+f38003b3389e
+farm bureau insurance of michigan|data engineer
+farm credit services of america|data engineer
+febac9f13307
+general motors (gm)|application & data engineer - gm defense
+greatamerica|platform engineer ii
+haramain systems inc.|senior data engineer :
+igel technology|devops engineer - cloud platforms and service operations
+infillion|senior devops engineer
+kpmg us|senior associate, data analyst – databricks, power bi & enterprise analytics
+lhh|devops engineer (azure, cloud, devsecops)
+lord abbett.com|devops engineer – ci/cd & automation platforms
+marathon ts|cloud platform engineer
+metric5|devops engineer - ts/sci - springfield, va
+minutehouse|data engineer
+mission technologies, a division of hii|devops engineer (hybrid) (secret eligible) - 30756
+nopsec inc.|devops engineer
+nyc employees retirement sys|senior cloud engineer
+payward|senior analytics engineer - finance
+pioneer consulting services|etl developer
+pioneer consulting services|sr. etl developer
+re build|devops engineer
+re build|sr. data engineer
+sedaro|devops engineer
+state of colorado|data engineer (remote from anywhere in colorado)
+sumersports|data engineer
+sumersports|mlops / ml platform engineer
+svitla systems|senior platform engineer
+tech vista|data engineer
+tenica|junior data engineer
+teradata|platform engineer - ai infrastructure & multi-cloud platform
+visual comfort & co.|data engineer ii
+volto consulting|aws cloud engineer
+webkorps optimal solution|senior python developer
