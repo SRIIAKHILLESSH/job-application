@@ -10883,3 +10883,133 @@ teradata|platform engineer - ai infrastructure & multi-cloud platform
 visual comfort & co.|data engineer ii
 volto consulting|aws cloud engineer
 webkorps optimal solution|senior python developer
+040a2c5daecc
+0848f5f30f70
+086d142672e4
+10fe6128dd45
+1b40abb049cd
+1c156bc693cc
+25200a740f3c
+2775c3f233a5
+2d8a70329720
+2fca05d07c13
+3156561c4ebe
+3a2dbacfd1d8
+3e55b0972f6a
+3ee043e06335
+450e493a8ff9
+49bdb9f6f745
+4ea6cb9db7c0
+4fa21194059c
+5a298202f1d7
+5c2ab3136a78
+68f74e10c4b1
+6a6c3c756cb1
+6cb93dc8c39f
+78653a2910a0
+7b4082103d3e
+7bf388a93740
+819724e39d81
+86c294a187b3
+885a55bd16be
+895e7107180f
+8be7474a77ef
+8bf4db112fdf
+8c4ac533e92e
+8e1a18386078
+9029a40380b2
+9160ab74303a
+946579339b40
+96dce1dd5fa0
+9c3d646b50fb
+a0351c953fcd
+a2bdf20d52c9
+a5aaeda09910
+aa9d39ba58a6
+accenture federal services|senior cloud platform engineer
+adt|cloud devops engineer
+ae1acce91d00
+air|data engineer
+amphenol cit|it cloud engineer ii
+andrew morgan|data engineer i
+assetmark|senior cloud engineer
+attainit technologies|devops engineer
+b1fd0921ff03
+b2238fed1217
+b89aa0a8719e
+barings|private markets data & analytics engineer, senior associate
+bb08293e8672
+bluecross blueshield of tennessee|associate data engineer ii
+boston children's hospital|data engineer ii-force registry (cardiology)
+brandes investment partners|senior data engineer (snowflake)
+c2370225a441
+c819b0ba91cb
+cgi|sr. cloud engineer
+charles schwab|senior etl developer
+citi|python developer, analytics
+conagra brands|senior data engineer – it portfolios: corporate & commercial
+crossword staffing solutions|ai devops engineer
+csc leasing|data engineer
+d501029fdc88
+d8c10fecc00f
+da9c588c32e7
+dd17f52ec570
+dea05c3eaae9
+deloitte|devops engineer with python development and ai skills
+dhanu global enterprises, inc.|clinical data engineer
+disney entertainment & sports llc|sr software engineer (python/aws)
+e037650e30ae
+e4f511f3eaec
+e920cedd7344
+ea5195504033
+ebaa01e2090f
+emonics llc|data engineer - entry level
+enpira|data engineer
+f558f940d50c
+f96ec6a96b2b
+f9e5e1cf0493
+fd8b550d4be0
+fe482f7509c3
+ford motor company|data engineer
+fujitsu|data analytics engineer ii
+genentech|data engineer
+green dream earth|senior snowflake data engineer (genai & cortex ai)
+innovcentric llc|python developer – data protection (fastapi / mongodb)
+jefferies llc|data engineering analyst - corporate technology
+jpmorganchase|senior analytics engineer, senior associate of morgan health
+koniag government services|monitoring/sre engineer (remote)
+lockton companies|junior data engineer
+majestic care|fabric data engineer
+marcus thomas|associate data engineer (cleveland, oh | hybrid)
+miami jewish health|github devops implementation consultant
+moody's|associate data engineer
+mrbeast|senior data analytics engineer
+nava tech llc|jr data engineer
+naviga inc.|sr. advanced cloud engineer- database
+neomax|cloud engineer (senior)
+next gen software solutions|sr data engineer, rockville, md | tysons corner, va | new york, ny | new jersey (hybrid ) | w2 only
+optum|senior data engineer (analytics)
+orthodox union|data engineer (analytics engineering & applied ai)
+outfront media|data engineer
+parahunt global solutions|junior data engineer
+parsons|cno python developer
+preos security|co-founder & python developer
+procare solutions|senior cloud engineer
+rsm|sr. associate, enterprise data integration and migration
+saic|big data engineer
+sospes|data engineer
+tachyon technologies|gcp data engineer
+taylor corporation|oracle devops engineer
+td|senior devops engineer
+tesla|data engineer, product recovery & battery recycling
+trilogy innovations|devops/ansible engineer
+unitedhealthcare|senior data engineer - remote
+vanguard|data engineer
+venture builders|senior snowflake data engineer (genai & cortex ai)
+verizon|ai engineer — ai platform engineering
+vidha it solutions llc|data engineer
+vystar credit union|senior infrastructure automation devops engineer
+west shore home|data engineer
+workday|software engineer - devops (us federal)
+world wide technology|observability & sre engineer
+wounded warrior project|aws cloud engineer
