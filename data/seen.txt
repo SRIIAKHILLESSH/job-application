@@ -11327,3 +11327,43 @@ q2ebanking|data engineer
 spot|data engineer
 the leading hotels of the world|associate data engineer
 v4c.ai|data engineer (hybrid - frisco, tx or phoenix, az)
+0cffa5e57611
+0d3b9d0ae900
+13ba59468b7f
+1a5e95e9aa82
+3d3a640539c6
+4755dd7ecede
+4bfb17803d66
+4deaccca6917
+58663f8fff32
+64b1df1ad6e1
+79bb31512f16
+7a969b8bfb05
+814e17e460ef
+amazon web services|amazon dedicated cloud engineer, adc2s
+american technology consulting llc|data engineer
+b94a478f266b
+beaecdb57246
+bv teck|kafka data engineer
+c3f897263da8
+ce52fe2194cb
+centene|data engineer ii
+centurion consulting group|sr devsecops platform engineer
+computer services|data engineer, qolo
+da1ee6f7b9bd
+daughters logistics llc|data integration and etl engineer
+db7b892e9cde
+e672087cf883
+enaoh|senior devops engineer
+fis|senior sre engineers
+foundation finance|senior data engineer
+grassroots carbon|data platform engineer
+pwc|devops senior associate - tax
+pwc|field service operations - technical devops consultant, sr. associate
+saic|data engineer
+stord|senior bi analytics engineer
+superworq|data engineer ii
+t-mobile|sr engineer, site reliability - billing platform operations
+t-rex solutions|devops kubernetes support
+the baer group|cloud engineer
+wells fargo|senior software engineer - python
