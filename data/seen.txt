@@ -11389,3 +11389,23 @@ phi air medical|data engineer
 primrose schools|data engineer
 usaa|senior data engineer
 zachary piper solutions|sr. cloud engineer
+0fec02a65ac5
+139d4c364254
+1d39a15b9aef
+1e27a6115db6
+63b060e9c888
+6a189ca3172a
+ad6e37709980
+apex fintech solutions|platform engineer
+b449a436228e
+deloitte|cloud engineer
+e8e49962c1fa
+elastic|senior platform engineer - developer productivity
+erias ventures|enterprise - devops engineer - kubernetes, terraform, aws
+f437058e53d9
+infoville inc|senior data engineer
+karthik consulting|sr. devsecops/site reliability engineer
+microsoft|senior site reliability engineer - ctj - poly
+northrop grumman uk|software engineer – software integration & cloud infrastructure
+nvidia|senior ai tools engineer, sre operations - geforce now
+westat|databricks engineer - hybrid
