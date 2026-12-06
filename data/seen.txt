@@ -11367,3 +11367,25 @@ t-mobile|sr engineer, site reliability - billing platform operations
 t-rex solutions|devops kubernetes support
 the baer group|cloud engineer
 wells fargo|senior software engineer - python
+29ebb370772e
+38714ec2168c
+494cdb924316
+53078466ec4d
+60726c69f6ee
+6a63fa75e566
+8f3ec88fe2b5
+8f7fb5f4cd00
+asembia|senior data engineer-microsoft fabric
+bv teck|modern data platform engineer
+c04b556e72eb
+d8df8607c5c5
+e31697085e7c
+globalfoundries|cloud platform engineer
+hub international|data engineer
+intuit|software engineer 2 - data platform
+kentech consulting inc|devops / security engineer
+och technologies llc|senior devops engineer
+phi air medical|data engineer
+primrose schools|data engineer
+usaa|senior data engineer
+zachary piper solutions|sr. cloud engineer
