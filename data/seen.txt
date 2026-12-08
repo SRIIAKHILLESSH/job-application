@@ -11583,3 +11583,41 @@ university of pittsburgh|health data engineer
 venmo|software engineer, backend python
 yudrio inc|senior etl developer
 zaden technologies|test automation and data engineer
+01f367f1edb4
+03965979c882
+12015264a45f
+1c2fd3df1e77
+1e1c930ff42c
+3320fecd2ccb
+38e5911b3928
+6a27dae35f40
+6c5b5ecd586b
+81101427deae
+81421f5f0975
+83e860f87032
+92e6def10138
+9916b0c5b20b
+9d0fd857815b
+ac946366b2a0
+asurion|sr digital analytics engineer
+b4fdcc506498
+credit genie|data platform engineer
+ctc group|devops integration engineer
+e499804c283c
+enaoh|sr data engineer with cyber security
+fb410ea57746
+global enterprise services, llc|mid-level cloud engineer
+homevision|data & analytics engineer
+jtec consulting|senior software developer (devops)
+next gen software solutions|developer standard ii (analytics engineer) | washington, dc - onsite role | contract w2
+rpotential|sr. data engineer
+simon property group|data engineer - microsoft fabric
+skydance|sr data engineer
+swoop|senior data engineer, nimblerx
+t-mobile|sr engineer, site reliability
+tista science and technology corporation|cloud engineer
+torentify|data engineer, sr. - 100% remote
+twenty-six defense|senior data engineer
+u.s. pharmacopeia|senior data engineer - remote
+utah county government|data engineer
+voyager technologies, inc.|cloud engineer
