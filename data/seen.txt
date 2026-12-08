@@ -11621,3 +11621,73 @@ twenty-six defense|senior data engineer
 u.s. pharmacopeia|senior data engineer - remote
 utah county government|data engineer
 voyager technologies, inc.|cloud engineer
+0447a7edafa8
+070316460489
+07f2f46238f4
+0bf3aaaf9433
+1c6fd2bb5feb
+2e07816a161f
+2fab4e165c67
+312198312a64
+38d1495bb4d7
+43aab7ecb6ef
+491962fce03d
+4a6070eb6b50
+5052f90367da
+57714f864678
+612cf0692776
+6249a3207502
+654afed1096e
+66a188b40c17
+725ecaa942d2
+72763dcf7c54
+7542ced2af85
+7be473eaacdb
+808d5694d203
+8b9db7ed9037
+9bedac99b23c
+9e27b5941d69
+a.i. solutions|devops engineer
+abade776d330
+ad0c7e1f48f9
+aritzia|digital - senior data engineer / data engineer, performance marketing
+aritzia|digital - senior data engineer/data engineer
+blu omega llc|senior data engineer
+c92e30749d30
+carter machinery company inc|senior data & analytics engineer
+cbf8611cd514
+coinbase|data analytics engineer
+collette|senior analytics engineer
+confenn technologies|senior devops engineer
+crane worldwide logistics|data engineer ii, data products
+crawford thomas recruiting|analytics engineer
+d27cc52c9944
+db5f1eb47957
+e-space|senior devops engineer
+e26f5f499833
+ea95cc9d375b
+ecolab|senior devops engineer
+ee9e2faaf53d
+ensisinfo inc|pam engineer strongdm and cloud infrastructure
+go car wash|data engineer
+granulartek llc|full stack / big data engineer (agentic ai)
+hathiant|devops aws engineer
+justhire technology|aws devops engineer
+marathon ts|data engineer
+new jersey resources|devops application developer
+nitka technologies|data engineer
+okta|sr site reliability engineer
+peraton|senior cloud engineer (aws)
+persona ai|engineer i, devops
+persona ai|senior engineer i, devops
+pinterest|sr. software engineer, big data, tvscientific
+scale ai|site reliability engineer, infrastructure & security
+shifamed llc|devops engineer
+sixt|senior quantitative analyst - data engineer
+stash|devops engineer 3
+strive health|sr. data engineer
+sweetwater|data engineer
+techfield|data engineer - associate
+the garrett group|data engineer - nec
+thorlabs inc|analytics engineer i
+yasmesoft inc|devops/mlops
