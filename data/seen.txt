@@ -12239,3 +12239,101 @@ systems planning and analysis, inc. (spa)|data engineer
 target|sr engineer - database platform engineering
 texas health and human services commission|database administrator / etl & data integration engineer
 venuiti solutions|devops engineer
+06962da24bd6
+0ac4dd2d9bf4
+0adb9efa4c1c
+0c0d6c425cda
+0f1825a6ef56
+0fee54774f91
+1152fa789ab6
+122c492b0c6d
+2266a04ddffb
+2ed6cd123420
+2ff54eb71c8f
+46adfc8cffe2
+46f9563624ec
+4b4f33492240
+4e56f526b1e8
+50b45a389639
+5cbd2166ee9f
+65ec3cdc1b52
+7205bea795e6
+78719a1e405c
+78d5876f89cd
+812347b9e6e5
+84e26801a6ea
+89bab558c884
+8bf997728edb
+93169bc2f3db
+95943f9c6a94
+9d2c88c1ad1f
+a03ba9169bb5
+a55a19b7c8c0
+aa0c26cb8939
+ac9ec3d48257
+alliant insurance services|sr data engineer (remote)
+amazon.com|data engineer
+amazon|data engineer
+american express|senior data engineer i
+applied information sciences|data engineer
+atlanticus services corporation|aws cloud engineer
+b62fe3a0bc84
+bdb6c628283e
+bf8b8e1eb651
+booz allen hamilton|data engineer, junior
+brex|senior software engineer, cloud infrastructure
+c174f902d0e2
+c9c5464120d4
+capital one|site reliability engineer 5, shopping tech (remote - eligible)
+cbiz compudata|cloud data engineer
+cc7a3dad2260
+cf4800ae8ad8
+cgi|pnc - etl developer - 76517
+charles schwab|etl developer - data engineer
+cognizant|senior azure devops engineer
+crisis24|analytics engineer
+cypress consulting|sr aws cloud engineer 100% remote – must be us citizen due to public trust clearance
+d276d65061e1
+df35751a0b2d
+e166ebaf3b66
+e1b77caee0d1
+e3dd7c3aa1cf
+e901891472bd
+e960d678efb8
+eapps tech llc dba magicforce|data engineer with snowflake and adv sql
+ensisinfo inc|ssis etl developer remote
+f59493e56b9f
+f894ec20e3e3
+fc686f20cf55
+ge aerospace|manufacturing data engineer
+gensler|data engineering specialist
+hbse|analytics engineer
+healthcare partners, mso|cloud engineer, insights and analytics
+hukariascendent|databricks engineer (senior and junior levels) - remote
+immuta|sr. data analytics engineer
+isr division systems|full-stack application and devops developer part time
+karman industries|data engineer
+kpit technologies|aws cloud & devops engineer
+kpit technologies|devops system engineer
+mastercard|senior devops/platform engineer
+mission underwriting managers, llc|senior data engineer
+missouri s&t|data engineer
+novem legion, llc|aws cloud infrastructure engineer
+opiniion|senior data engineer
+oura|senior data engineer – supply chain
+pantheon data|data engineer
+planetart|cloud infrastructure engineer
+protective|associate data engineer - obsidian
+raytheon|software engineer ii - python & cloud services (onsite)
+rivian|ml infrastructure engineer, data pipeline (all levels)
+schring consulting|data integration engineer
+security state bank & trust|data engineer
+sj innovations llc|cloud engineer
+sospes|senior data engineer
+spear ai|data engineer, platform
+technology next|devops engineer
+univeristy of colorado boulder|crm devops release analyst
+virtual service operations|aws devops / full stack engineer
+wipro|azure data engineer
+xcelerate solutions|data engineer / bi developer
+zeta global|senior data engineer
