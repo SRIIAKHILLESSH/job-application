@@ -12389,3 +12389,39 @@ sentact|senior cloud engineer
 the applied research laboratory at penn state university|cloud engineer
 total quality logistics (tql)|senior data engineer
 v-soft consulting group, inc.|senior azure cloud engineer
+11ab415ed07f
+2262ac797e2a
+38cf5f8f7fe9
+491598ad7ce6
+50b2dac738e4
+53bbd5e2c81e
+5c248b190f26
+5c9b688c0ade
+6d8f3faae7f7
+6dbf1579585d
+766ff444a930
+90ebe1336fe2
+929e72081161
+96b6b3fc5e09
+9b43d1701f7d
+aaa auto club enterprises|d & a associate data engineer
+ab88b3590362
+american association for cancer research|senior data platform engineer, aacr project genie (remote status)
+apex clean energy|senior infrastructure & platform engineer
+ayushi software services group, inc|junior data engineer w/ ai/ml/kafka streaming
+charles schwab|senior data engineer
+comcast (cc) of willow grove|data engineer 3 - freewheel
+dd324a5911f0
+experis|infrastructure cloud engineer
+f3a32e159ecb
+immersive grounds, inc.|associate software engineer – windows applications & devops
+metasoft|gcp cloud engineer senior
+remote hunter|ssis etl developer remote
+takeda pharmaceuticals|data engineer
+takeda|data engineer
+the university of texas at austin|etl engineer
+virtual service operations|cleared aws big data engineer
+virtual service operations|cleared aws modeling and simulation data engineer
+yobi ai|data engineer - platform
+yobi|data engineer - platform
+zadara storage|devops engineer
