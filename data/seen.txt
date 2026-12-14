@@ -12439,3 +12439,23 @@ pacific gas and electric|site reliability operations analyst, ass
 transunion|devops engineer (cloud & hybrid infrastructure)
 university of texas at austin|etl engineer
 wellmark blue cross and blue shield|associate enterprise cloud engineer (open to hiring at the enterprise cloud engineer 1 level)
+0ceac64bbba7
+1598ccf938fb
+3eead6325bfb
+58942db89029
+5ffffff410b8
+af8bb124b309
+amazon.com|data scientist, central data engineering and analytics, na stores
+axogen|azure devops ai infrastructure engineer
+c5eba99f30b0
+code360 inc|aws devops engineer
+d2d18a1be608
+da0ab90700df
+deloitte|senior delivery consultant, cloud data engineering
+dv chain, llc|cloud engineer
+engine|senior data engineer | databricks, azure, python & kafka/confluent
+f271896175f6
+flatrock wealth partners|data engineer
+gee group|sr. python developer
+infor|devops engineer
+ntech workforce|aws cloud engineer (active top secret clearance)
