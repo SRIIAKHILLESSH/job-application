@@ -12459,3 +12459,27 @@ flatrock wealth partners|data engineer
 gee group|sr. python developer
 infor|devops engineer
 ntech workforce|aws cloud engineer (active top secret clearance)
+052e30950917
+05e7a2da0764
+1b2a755ba523
+5f9c2b4099fd
+747d702f6663
+7b94ef6c7b32
+9280f2e402be
+94cc49d43127
+9926f8d59c89
+a2bb1702503a
+alephys|databricks data engineer
+amerisure insurance|platform engineer ii
+axogen|azure devops  ai infrastructure engineer
+d0789c2d54df
+f724b9bc96a7
+first citizens bank|senior data engineer - devops (remote - nc, az, tx, fl)
+ford motor company|devops enablement engineer
+forescout technologies inc.|azure devops engineer
+holland america line|senior devops engineer
+remote hunter|jr devops engineer (100% remote)
+talenthop|cloud devops engineer
+total wine & more|senior devops engineer
+tower research capital|senior platform engineer, build & developer infrastructure
+workday|mid/senior site reliability engineer (us federal)
