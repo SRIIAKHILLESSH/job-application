@@ -12899,3 +12899,59 @@ pnm (pnmr)|data engineer, data it platform
 resource innovations|senior data engineer
 sovera corporation|full stack software engineer, internal tooling and devops
 usaa|etl developer
+013d72118178
+02ea2ae6b10c
+259ff9f1e286
+27faa5cafd0b
+33ccf284338a
+374175de1c10
+4e02dee8e916
+5c11c3bdf1bd
+5db94296a12a
+5e2f1b2a2fad
+6974b2853f70
+6d2aa9668943
+7168e61b453a
+722d2250665e
+73a62523deaf
+8e1165a10e53
+94d69237aac7
+9649edf15b4f
+a606cbe4ffbc
+acd5d47a9ebc
+adventhealth corporate|data engineer ii
+amazon web services (aws)|data engineer ii, aws product bi
+amazon.com|data engineer, central infraops analytics team
+ampcus inc|data intelligence - sr. data engineer
+ampcus inc|sr. devops engineer.
+ampcus inc|sre / devops engineer
+anduril|mission analytics engineer
+bf8c83f3c218
+c225533e6558
+c5698b23ee0b
+caf1a4201de2
+careersoft links private limited|senior etl developer
+caterpillar|aws platform engineer
+caterpillar|data engineer
+color|senior analytics engineer
+d9tech resources, llc|big data (data lake) engineer, aws (ts/sci)
+dawn security|senior devops engineer
+dc40c51875b5
+digipulse technologies inc.|sr python developer -w2
+empowerit solution llc|cloud engineer (aws and keycloak)
+f0f7c42be1c4
+f281030dcc20
+f42d423429e4
+factrex|data engineer
+green key resources|python developer
+health data analytics institute|senior platform engineer
+invictus capital partners / verus mortgage capital|data engineer
+magnite|senior data engineer (data platforms & distributed processing)
+nsd international|azure data engineer at a major japanese bank 1655
+rapidminer|analytics engineer
+snowflake|cloud devops engineer
+startekk inc|data engineer - local candidates only
+systems engineering solutions corporation|azure cloud devops engineer
+themesoft|onsite_gcp data engineer_tn
+wipro|devops engineer l4(contract)
+yusen logistics|senior devops engineer
