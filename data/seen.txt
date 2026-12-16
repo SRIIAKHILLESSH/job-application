@@ -12861,3 +12861,41 @@ university of michigan|data engineer senior
 up management llc|senior devops engineer
 xplor technologies|ai data engineer
 zscaler|sr. site reliability engineer-federal, security clearance
+087ec439d447
+0bd506a91671
+0faf20bd452b
+2d3e51f890fd
+5334aace55ce
+5a14d0088936
+5ee300a8cf4c
+63635649bb52
+66degrees|data engineer, contract
+6a6d8b1d4309
+8a8e9b6d970a
+8b063774e7af
+96087387e019
+a01edcfee464
+a5585b01241f
+ac36e4a1d8bd
+aevius labs|senior platform engineer
+amazon web services|data engineer ii, aws product bi
+ampcus inc|data engineer ( data bricks)
+ampcus inc|data engineer ii
+ampcus inc|devops engineer
+ampcus inc|senior data engineer
+cgi|senior databricks engineer
+deloitte|cloud engineer (azure)
+e10b2a23b457
+eff892ea41d2
+f01e168a514e
+f9d69356f2f2
+globetrotters|cloud engineer
+kagr llc|data engineer 4
+occam solutions|data engineer
+onyx government services, llc|cloud engineer (secret clearance)
+palo alto networks|senior devops engineer fedramp (cortex)
+palomar holdings, inc.|sr. data engineer
+pnm (pnmr)|data engineer, data it platform
+resource innovations|senior data engineer
+sovera corporation|full stack software engineer, internal tooling and devops
+usaa|etl developer
