@@ -13033,3 +13033,97 @@ sosi|devops engineer
 university of michigan information and technology services|data engineer senior
 verus mortgage capital|data engineer - mortgage data & integrations
 zelis|data engineer 2
+0108d63541a7
+0b4484dc367f
+1157d89ea756
+11c99e2721a2
+2747ca7468c2
+2f0d25ded18d
+332ccc5578ca
+355113eba7d1
+3e38f09a99d5
+5ebcae444f2c
+6c7b19e2a6fe
+6cf5a21ddb59
+6f077eceef41
+764284689807
+77510a87987c
+776f012c18f8
+7a5f6e5d9129
+7b89a45a81f7
+7ff510930818
+849475d63108
+89c3b26260e8
+955ca11aeedd
+974ad448c325
+995a140c1046
+9a510a213837
+a57f3e8e730b
+acc2c724088b
+accelya group|cloud engineer – ndc-mar aws platform operations
+accenture federal services|junior cloud infrastructure engineer
+ad0c9abac7c8
+all it solutions llc|python developer with aws
+amazon web services (aws)|data engineer ii, data engineer,data center capacity delivery
+amazon.com|data engineer ii, shiptech analytics
+amazon.com|data engineer, secure third-party tools
+arcwood environmental|devops engineer
+bbc69f255347
+bbddb20a7b05
+bd23d2da3c65
+c073352cec04
+c12fd958e93e
+c35d37c27d0d
+c9335184b7d8
+caci international|senior gis data integration engineer
+cca5d69b033a
+city national bank of florida|data engineer
+coorstek, inc.|data engineer i
+d1aad7a0a32e
+d394543b91a2
+d3a6fdd85256
+ddec102c13ff
+deloitte|converge marketing - data engineer_products & platforms
+deloitte|devops administrator
+e16e8c656c4e
+e8dd6cb95349
+eceeaa98963e
+econsortium|data engineer
+ecs|aws cloud infrastructure engineer
+edfbca2d9ba4
+ey|tax technology and transformation - finance transformation - data engineer - senior
+f244e40f48d8
+f64929ad7143
+f765ae52d3fe
+firestorm|cloud engineer
+fyerx global private limited|senior data engineer – databricks, pyspark & unity catalog
+fyerx|data engineer – python, sql & etl pipelines
+fyerx|senior data engineer – databricks, pyspark & unity catalog
+geon technologies|senior devops engineer/ kubernetes platform engineer
+htc global services|senior data engineer – power bi & google cloud bigquery
+innovcentric llc|senior python developer – data protection engineering (global financial services)
+intégral|devops engineer
+jackson family enterprises|sr. data engineer
+knitt|data engineer
+launchtech|cloud engineer
+neerinfo solutions|analytics engineer (healthcare / medicare advantage)
+nexzentek|data engineer
+nitka technologies|fullstack python developer
+northwestern mutual|data engineer
+ntt data|ai ops / devops engineer
+palomar|sr. data engineer
+pantheon data|senior cloud engineer
+path robotics, inc.|senior platform engineer- devops
+perry weather|senior data engineer
+petsafe brands|data engineer i
+power3 solutions|senior devops engineer/ kubernetes platform engineer
+raptive|sr. site reliability engineer
+raymond james|sr platform engineer - devops
+referral board|distinguished site reliability engineer, platform infrastructure
+saic|aws cloud engineer sme
+ses corporation|azure cloud devops engineer
+sosi|data engineer
+the clearing house payments company|senior cloud engineer
+ubicquia llc|sr. devops engineer
+vaylent|senior aws cloud engineer
+walgreens|data engineer ii
