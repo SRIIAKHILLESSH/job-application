@@ -13231,3 +13231,69 @@ tharu technologies|senior platform engineer - specialized (multi-cloud)
 tyson foods incorporated|data engineer i
 uc health|it cloud engineer ii, full time, first shift
 uc health|it devops engineer ii, full time, first shift
+#twiceasnice recruiting|senior azure platform engineer (ci/cd exp. req, $140k-$175k) hybrid
+005f87496ede
+03020c2de4c1
+03f955481906
+04f8ec189f14
+0e0d7d6c1585
+11fa8d5fd13b
+17552725ed23
+28646c0e40eb
+2e512d33a82c
+3cloud|senior cloud engineer - infrastructure
+406ccbdbfd35
+4d11274058b3
+4f5a2797c8e2
+5df8dd597c29
+6067804e904c
+745b372f64d6
+7477529b24d7
+87d0fc9cd2ab
+9612751cc690
+a343d5c833b6
+alsac/st. jude children's research hospital|data engineer ii
+amoha recruitment services llc|cloud engineer
+analytica|data engineer/fast hiring
+apetan consulting llc|aws cloud engineer sme / remote
+apple|senior site reliability engineer
+apple|software engineer (aml), ai & data platforms (aidp)
+applied information sciences|devops engineer
+bankwell|senior cloud engineer
+bc6c7c5e5688
+bf9ceafe2ccd
+black eagle defense|sr. principle devops engineer
+c10ea6583176
+c4e8b3703f8f
+california department of industrial relations|cloud engineer
+cc88b8a24d46
+citi|data engineer
+clockwork|devops engineer
+cloudforce|senior data engineer
+d4e05bab778f
+d75b93e25021
+d9b1ca0226d8
+dcb3fe8bdb2d
+e02807d6b7d0
+e1b590d4a3a0
+egrove systems corporation|python developer with strong ai experience
+f5843dba5945
+fb21946f0f23
+fcf380dc0170
+gainwell technologies llc|senior application devops engineer
+gitlab|intermediate backend engineer (python), ai platform: evaluations
+ifas llc|cybersecurity analytics & data engineer
+koniag government services|data engineer (snowflake)
+l3harris|senior specialist, software engineering (devops/iac)
+legato, llc|data engineer (n4)
+merck|sr. scientist, process analytics engineering
+northramp|data engineer (google bigquery)
+northwest partners|cloud engineer – government cloud
+onesource cloud|data engineer
+peraton|senior cloud platform engineer
+premier technical services|cybersecurity data engineer
+raytheon|oscq data science and analytics engineer
+turnkey solutions llc|data engineer
+tyson foods incorporated|data engineer ii (onsite)
+wawa|associate data engineer
+zvolvant|palantir foundry data engineer (secret clearance required)
