@@ -13395,3 +13395,74 @@ unitedhealthcare|data engineer - minnetonka, mn
 vaco by highspring|sr. analytics engineer
 veracity ventures inc.|healthcare analytics data engineer - w2 candidates only
 worldwide clinical trials|azure cloud engineer
+00cc7ad19b9b
+0790495b5b83
+1101f6a063ef
+1b520b5e5f22
+2567eaeece57
+2c04347a4203
+313f43b556a8
+32352919c137
+38c3dba57b70
+3f48f3773431
+42d709260e29
+4437fed3ffa8
+4aaee780227a
+4f329b030d07
+5c4a68586721
+64777de551c7
+725ec219c69d
+79979d530581
+7b99967c53fe
+800bba0a8145
+80d3aeed2a1b
+81e442e1ca5f
+9408d11bbecb
+9f153fedf02b
+aa19433fba97
+ae34cb38fd9d
+ae849b8c2a69
+amazon.com|data engineer i, advertising demand enablement & product ops (depo)
+amazon.com|data engineer, wwasft - fire analytics
+amazon|data engineer i, advertising demand enablement & product ops (depo)
+amazon|data engineer, wwasft - fire analytics
+ameresco|data engineer
+andromeda systems incorporated|senior data engineer
+b005ddbe623a
+b506cb8fcdf6
+c6468434f2f2
+camptek|senior devops engineer (azure)
+cargill|senior platform engineer - cloud
+chubb|senior data engineer
+cognizant|devops engineer – google cloud platform (gcp) - sr. associate
+dfd55fb85636
+e004cbb567aa
+e5b29fda376b
+e813e64ce16c
+egrove systems corporation|devops engineer
+expression|junior data engineer (dea)
+f13837c88405
+general dynamics information technology|data engineer - junior (conversion)
+grambling state university|senior devops engineer - (it statewide senior engineer, asp 50691427)
+ibm|authmind - senior devops engineer
+ltm|senior data engineer
+lumen|ai technologist - data engineer
+mindex|senior data engineer
+octave|senior data engineer
+optum|sr data engineer - hybrid optumrx
+premise health|analytics engineering analyst
+protective|associate data engineer (fabric, power bi, sql) – p&c specialty insurance
+renaissance life & health insurance company of america|data platform engineer
+ridgemont equity partners|analytics engineer
+sephora|senior software engineer, sre tools & telemetry
+sidley austin llp|devops engineer
+sidley austin|devops engineer
+smith arnold partners|senior devops engineer
+state of louisiana|senior devops engineer - (it statewide senior engineer, asp 50691427)
+tennessee titans|data engineer
+tops products llc|senior devops engineer (azure)
+req# 362
+travelers|data engineer i (aws, python, genai)
+trinzic|devops specialist
+veerteq solutions inc.|data engineer – azure data factory / healthcare data
+veerteq solutions inc.|data engineer – databricks / pyspark
