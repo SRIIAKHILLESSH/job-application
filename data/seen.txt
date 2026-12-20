@@ -13526,3 +13526,49 @@ staffworxs|sap data engineer
 talentforge|data engineer or data analyst
 unitedhealthcare|data engineer -  minnetonka, mn
 veerteq solutions llc|data engineer – azure databricks
+044582d89fd3
+162aa8246fdc
+1d529701780a
+233acf789a1e
+28e45a65bfd1
+2c0d059265bc
+2e1662e9f32b
+33e7851419bc
+50ed8af420d6
+5c297d0d9426
+5da8edc025a1
+5fb04d412f1c
+76ed7a2964cb
+9cb6f6c2c109
+a63badd39496
+a8514877cccb
+abfe9c215de5
+af805161f3dc
+amazon|data engineer ii, advertising & marketing performance intelligence
+ba620cb449e6
+base-2 solutions, llc|devops engineer 2
+base-2 solutions, llc|devops engineer 3
+code360 inc.|devops engineer
+code360 inc|cloud devops engineer
+code360 inc|data engineer
+communitycare hmo inc.|business intelligence - data engineer 133-2016
+compugroup medical se & co. kgaa|emedix devops engineer
+concentrate ai|senior devops / sre engineer
+criticalsolutions, llc|sre data specialist (w/ active secret)
+db3ca68b48de
+deloitte|aws infra and devops cloud engineer - delivery consultant, infrastructure engineering solutions
+deloitte|devops engineer
+dragos, inc.|senior cloud infrastructure engineer
+ebac3d9e7fd0
+ec6403bc1553
+engine|senior data engineer
+euna solutions|devops developer - euna grants
+f63bd569ac68
+falconx|senior trading systems devops engineer
+first citizens bank|sr. cyber analytics data engineer (remote nc, az, tx)
+k2 space corporation|senior site reliability engineer
+nunez community college|senior devops engineer - (it statewide senior engineer, asp 50691427)
+qvest us|devops engineer
+qvest us|senior devops engineer
+referment|senior data engineer (4ed9609)
+superworq|data engineer (remote)
