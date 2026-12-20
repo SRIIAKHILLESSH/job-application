@@ -13466,3 +13466,63 @@ travelers|data engineer i (aws, python, genai)
 trinzic|devops specialist
 veerteq solutions inc.|data engineer – azure data factory / healthcare data
 veerteq solutions inc.|data engineer – databricks / pyspark
+05ca5a02c6f9
+076a481a2cef
+0dcb08371acd
+0e824c4bdc2d
+1f27cfa6dae7
+20e39d992c5f
+2c743f084b7a
+32126575a4ca
+3585f30e5da3
+37668c5d6cde
+5b9640375144
+6a3b37948e4c
+82a4cb268933
+857319df04bb
+8aedb2f6a872
+8dffd59eb23c
+93bab90d95fc
+984cd4a899e6
+9f60c9ee1c5e
+a6adf17ff129
+a8d25509843c
+amazon.com|data engineer ii, advertising & marketing performance intelligence
+base-2 solutions, llc|devops engineer 4
+base-2 solutions|devops engineer 4
+bbf2c78e454d
+booz allen hamilton|electronic health record data engineer
+capital one|data engineer 5
+castlight|e3- data engineer
+clera|founding cloud infrastructure engineer
+d07eb7195545
+d186eb3b227b
+d8219f200c77
+debd11d1bb3f
+e00389800a76
+ec9cf27ffcbf
+erias ventures|enterprise - senior devops engineer - aws, terraform, kubernetes
+ey|sdc bcm tech devops engineer---senior--dallas
+f6de64d7cc4a
+f998d9485d34
+fonzi ai|data engineer
+high side technology|python developer
+johnson controls|data engineer
+kpmg us|sr. associate, data engineer - pyspark
+mogel|devops engineer – cloud & ai enablement
+motion recruitment|senior data engineer / snowflake / dbt / web scraping
+netflix|site reliability engineer 5, edge security & reliability – open connect
+nvidia|senior physical ai data engineer
+objectways|data engineer
+protective life|associate data engineer (fabric, power bi, sql) – p&c specialty insurance
+pwc|acceleration center - data engineer - python - experienced associate
+recruiterforge|data engineer (remote)
+saic|cloud infrastructure engineer
+silverthorne advisory group, llc.|data engineer - advana
+sni technology|data engineer
+sonifi|devops engineer
+sotalent|python developer
+staffworxs|sap data engineer
+talentforge|data engineer or data analyst
+unitedhealthcare|data engineer -  minnetonka, mn
+veerteq solutions llc|data engineer – azure databricks
