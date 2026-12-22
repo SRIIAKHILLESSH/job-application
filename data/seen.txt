@@ -13826,3 +13826,93 @@ vantor|sr. devops engineer (ts/sci)
 victory capital management inc|senior platform engineer
 washington national insurance company|sr cloud engineer - remote from any us-based est or cst time zone
 zachary piper solutions|data cloud engineer
+002bae9e5e46
+113fd8cd98ea
+140b201d4242
+1a2c695f0d75
+1b143b38d91c
+1c74b4a2493a
+1deeceefbfe0
+34183be756e8
+37d4219f1e57
+395a75b13ba3
+3ba973847538
+3de6991fbdd7
+40ff026bff16
+4c533ae5e728
+5dc0781b7210
+67e2cddb8d11
+696eabb24d98
+6c5b0c860aed
+6gpi|data analytics engineer
+73d7413cd052
+78bc2b824ee0
+81bb91c9fcb9
+82048e29f738
+918bb1a58136
+931a3361d986
+a7a35954c9cb
+a90a1df2f4b7
+a9a92039e8e9
+ally|cloud engineer
+appgate|senior devops/infrastructure engineer
+ashby|data engineer
+b27791e5599c
+b4d5a8642d99
+b63835ce86cb
+backstory|senior data engineer, data platform
+be4461ff835a
+boosta|middle devops | techcore
+c4f9f354125a
+c8b3cdc8d7fe
+caddis solutions|senior software engineer – site reliability
+cathexis|senior data engineer
+cdf675cd9249
+ced6fa36edd8
+cloudshape|azure engineer / cloud devops engineer
+cognizant|databricks engineer/pyspark sme
+command post technologies, inc.|devops engineer, ai systems
+cvs health|sr. data engineer - data governance/analyst
+d37826f9b00a
+d4095192d646
+dc3914d5471d
+eaa929029c83
+edgewater federal solutions, inc.|sr. aws platform engineer
+f2bf27d28187
+f37e30659fe2
+f75f06ac9cf9
+f89bb033e0de
+fd0177dc268f
+febd733f2994
+geico|data analytics engineer ii
+geico|senior data analytics engineer ii
+icp group|cloud infrastructure systems engineer
+imanage|senior devops engineer
+industrial electric mfg. (iem)|analytics engineer
+infusive solutions, inc.|cloud infrastructure engineer
+innorev technologies inc|cloud engineer – midlevel
+landing point|databricks data engineer – junior/mid level
+ltm limited|senior software engineer – industrial data integration
+new york city department of housing preservation & development|it - data engineer for the division of hpd tech
+omnissa|sr. devops engineer
+optum|senior data engineer (cloud infrastructure)
+placify solutions llc|devops engineer
+prestige staffing|senior devops engineer
+program management solutions|senior data / platform engineer
+quindar|sr backend software engineer, command & control (python)
+selby jennings|senior cloud engineer
+seminole hard rock support services|devops engineer ii
+surge infotech llc|devops engineer
+surge it|devops engineer
+t-mobile|sr engineer, data - finance data platforms
+tesla|data engineer, production control, megapack
+tmc technologies|devops engineer - senior
+tms llc|fivetran developer / data integration engineer | raritan, nj (hybrid) | 12+ months
+total quality logistics|senior data engineer
+travelers|data engineer ii (aws, databricks)
+two95 international, inc|devops engineer (azure, bicep and github actions)
+vantor|gis devops solutions engineer (ts/sci)
+vs techsystems|data engineer
+weekday (yc w21)|python developer
+wiz (a google company)|devops engineer (nyc)
+world wide technology|devops engineer
