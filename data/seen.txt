@@ -13718,3 +13718,111 @@ tharu technologies|senior cloud engineer - aws
 topdog law|senior data engineer
 uc davis health|senior cloud engineer - finops
 volto consulting|python developer with ai
+08d39d89afc6
+178075963dbf
+235757c72a07
+279ea749ed28
+28aab35e8bbf
+2966dde9e5e5
+2a75583ecc72
+3aafebf75554
+3e953b67d6de
+3fa7354bf159
+4fe19f851fab
+59ec53ebbaa4
+673579fcecaf
+6f9e2405991d
+70c8ac06d3b8
+71e992e75135
+72c83b8ca9f8
+7cc5c78b834d
+83aa66cd9cb6
+841e2223be20
+8621ab9abec0
+8d4e7521d9c8
+90800f6067af
+9bce75aa0553
+9d65e1888868
+a2ff91096257
+a30d40d07dc3
+a9aafc784496
+acd0044a007c
+ally financial|cloud engineer
+alter domus|data engineer chicago, united states new york, united states dec. 21, 2026
+amazon.com|data engineer ii, amazon health services
+amazon|data engineer ii, amazon health services
+anduril industries|senior data engineer
+appgate cybersecurity, inc.|senior devops/infrastructure engineer
+astreya|gcp cloud platform engineer with gke clusters exp
+atlas technica|cloud engineer
+aurelus solutions llc|senior devops engineer
+avidity science|devops / technical support specialist
+b1bdffdad615
+b7bf2432f613
+bayer|na anz ps data engineer
+bbd6a119395a
+bde87f49d23f
+be06d00f1a57
+boyd gaming corporation|sr data engineer
+boyd gaming|sr data engineer
+c40f968834b7
+c9ecf2bc66cb
+caddis solutions|senior systems administrator – linux & devops
+cd38fd8c3151
+ced96d6db75f
+cf53e3922386
+cgi|sr. sql server data engineer
+cno financial group, inc.|sr cloud engineer - remote from any us-based est or cst time zone
+cno financial group|sr cloud engineer - remote from any us-based est or cst time zone
+coinbase|senior threat intelligence platform engineer
+comtech global, inc|senior data analytics & ai engineer – snowflake cortex / enterprise data platform
+concertocare|analytics engineer
+corvano|data engineer
+cvs health|senior cloud engineer
+d08286b0023a
+d683dfba408e
+dc6e8564a0a6
+dexian|data engineer (ts/sci clearance required)
+e252cfb2f5d2
+e597acab8b9a
+e5dc47669f39
+e7fd28a3d094
+e812ad302acf
+e8d921e59e1d
+eaee61137296
+ebay|devops engineer
+edmunds govtech|data engineer
+elastic|senior ai platform engineer, revtech engineering
+f5c2c74d7237
+f7478ba9cd0f
+f7d2c25fad72
+fc18a3568660
+fedbdadd7f7a
+first federal bank of kansas city|data engineer
+grimco, inc.|senior data engineer
+grvty|data engineer
+guidewire|senior software engineer - data platform and analytics
+guidewire|software engineer - cloud data platform
+harris computer|data engineer
+highstep technologies|talend etl developer for data migration (oracle, db2, sql server to cots system)
+infoorigin inc|data analytics engineer – snowflake & genai || columbus, oh
+jefferies|data engineer - loan iq
+medpace|data engineer (ai)
+motion recruitment|full stack software engineer (python) - boston, ma
+neodymium|senior data analytics & ai engineer (snowflake cortex / enterprise data platform)
+overture partners|senior analytics engineer
+palo alto networks|devops engineer (unit 42)
+precise software solutions incorporated|cloud engineer ii
+prendio - bioprocure|senior data engineer
+pwc|senior data engineer
+realtek consulting llc|senior backend engineer – python / fastapi
+rippling|senior analytics engineer, gtm
+superworq|data engineer - remote
+talenthop|associate data engineer (fabric, power bi, sql) – p&c specialty insurance
+talentola|ssis etl developer
+trimble|site reliability engineer
+twilio|devops engineer (observability)
+vantor|sr. devops engineer (ts/sci)
+victory capital management inc|senior platform engineer
+washington national insurance company|sr cloud engineer - remote from any us-based est or cst time zone
+zachary piper solutions|data cloud engineer
