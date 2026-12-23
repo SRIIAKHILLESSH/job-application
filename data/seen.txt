@@ -13984,3 +13984,79 @@ the kpm group|senior data engineer - healthcare
 ultimus fund solutions, llc|devops engineer, ai platform
 urbanize|data engineer (data acquisition)
 vse|data engineer (usi8)
+0d8209506dfe
+1000 kyndryl, inc.|early career consult program - associate data engineer
+128982259763
+1a0dce1813da
+1c005a76c848
+1cab401b5015
+1d61d5ab7ed8
+272df43b5ff7
+2798fbce01dd
+2d7bce508193
+2dcd63e62704
+3867c8efa8c0
+39238d29c460
+43dec6c923b1
+465a75435dee
+61c73bc77400
+71bdecf0f925
+7ca8d38549d2
+92e6f62acd80
+937d7ce53cc3
+966de07d8954
+a5c298f3d8d3
+a631d1f9050e
+a64533d53898
+abd9d8aba179
+aflac|it data engineer i (ai/llm's)
+apple|sr software engineer (security) - ai & data platforms (aidp)
+atc|python developer
+b3164806d06b
+b4cefd9f1fa4
+b904351462b3
+bloom|senior cloud infrastructure engineer
+centraprise|junior ai python developer – ai/llm
+cloud reboot|ai data analytics engineer
+confidential|data analyst (sql, python, snowflake & databricks)
+core4ce careers|mid-level devsecops engineer (openshift virtualization / platform engineering)
+d405346e6cd4
+d4adf1aa1dbe
+d51d6235df11
+d59285f845ef
+d6e6f3c84f3c
+d757c0b2512b
+d8b1e0f776e8
+deloitte|databricks engineer / data engineer ii
+ec3078306e64
+eitacies inc.|snowflake data engineer (aws)
+evio|software engineer (aws / python)
+evo technologies|devops engineer
+f65defd60b9d
+fbc8e4c277e1
+fc61795a8d01
+gallup|senior python developer
+global information technology|google gemini enterprise & gcp cloud engineer
+greatamerica financial services|senior platform engineer- devops
+hubbard broadcasting|data & analytics engineer
+infosys|genesys cloud engineer
+isphere|senior data migration / etl developer
+itopendoors|devops engineer
+johnson health tech north america|senior data engineer
+limble|data engineer, data products
+mckinstry|building data engineer
+michels corporation|senior analytics engineer
+mohegan sun|analytics engineer
+mphasis|python developer
+mutual of omaha|aws platform engineer – cdk & developer tooling
+nextech solutions llc|data engineer (seme division)
+onin search|junior data engineer (active secret clearance)
+otter|analytics engineer
+pacers sports & entertainment|senior data engineer - analytics
+pnc|software engineer associate (python, apis, ocp/kubernetes, nvidia gpus)
+rios partners|python developer
+rios partners|senior python developer
+sap|sap ns2 btp devops engineer – active ts/sci with polygraph
+spot2nite|software engineer (devops)
+university of phoenix|senior bi analytics engineer
+welltower, inc|senior aws cloud engineer - onsite frisco, tx or nyc
