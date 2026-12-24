@@ -14142,3 +14142,79 @@ wambi|devops engineer
 wambi|devops engineer - contract, remote
 welltower™ inc. (nyse:well)|senior aws cloud engineer - onsite frisco, tx or nyc
 wolters kluwer|product software engineer - cloud sre
+00021717cc33
+0d3f0432b66b
+0e5bffa7e1c7
+0f507fa3e700
+1d174b1a7ad6
+1d4829810f8c
+1df66390d7d1
+2993feebace6
+2a0b71044e4e
+2bc20dbedb99
+3cb8e76ddb72
+3ee574901296
+4368074303b9
+4399daa36d4d
+43a75f1dbc80
+45e1901d44ad
+4a47a9503bc6
+55531660df67
+59f39cff1aca
+68a4d74cfaf9
+6fd0ce8c1719
+7702a5ab6760
+78f378d4d0ca
+7946a8100554
+8022999425e9
+89161b4c96f0
+8aa1ecdcfbd2
+915f02dfea51
+9186ebf6ac3b
+98fd7bab3f6c
+996a842cc325
+amazon.com|software development engineer ii, amazon security data engineering, boat
+atoms careers page|analytics engineer
+b17a75fa5169
+b8c3d55de3d0
+bae systems, inc.|devops engineer (hybrid)
+booz allen hamilton|platform and data engineer, senior
+c9f4a3ce0f91
+celebal technologies|senior databricks data engineer
+cherokee federal|cloud devops engineer – kubernetes
+chs inc.|data engineer, associate
+core one|expert devops engineer
+davidson technologies|devops engineer - huntsville, al
+deloitte|ai devops engineer
+delta air lines|senior data engineer, enterprise platforms and integrations
+e-solutions|sr. python developer - fulltime
+ea16b4249f1b
+ee145cc23bfa
+f2e749852fac
+f4d7f9b0fc08
+fortellar|data integration engineer
+hdr|devops engineer
+impiricus|data platform & integration engineer (contract)
+jobgether|etl developer
+jobgether|senior data engineer
+kidde-deugra brandschutzsysteme gmbh|data engineer (puerto rico)
+kidde-deugra brandschutzsysteme gmbh|data engineer (sap bw) (puerto rico)
+kidde-deugra brandschutzsysteme gmbh|senior software engineer, devops - cloud (hybrid)
+kidde-deugra brandschutzsysteme gmbh|senior. platform devops engineer (onsite)
+kidde-deugra brandschutzsysteme gmbh|senior. platform engineer devops- (onsite)
+kidde-deugra brandschutzsysteme gmbh|software engineer ii - devops / infrastructure (onsite)
+kiewit|data engineer 1 - kiewit technology group
+lafayette group|senior data engineer - senior associate
+lasalle intelligent solutions|senior data engineer
+mutual of omaha|integration platform engineer (mulesoft/aws/java) – remote
+ngpartners|senior devops engineer
+optum|sr platform devops engr, sre  - remote
+oregon department of corrections|data engineer, information systems specialist 5 (salem)
+razor|devops systems engineer (aws & databricks)
+robert half|aws/python developer
+ryan|data engineer - data platforms & ai
+swiftrok|data engineer
+synechron|senior python developer gen ai llm - charlotte, nc
+talenthop|data engineer - avanade conversion
+trubridge|sr. azure devops engineer
+vlink inc|senior devops engineer
