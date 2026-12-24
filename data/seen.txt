@@ -14060,3 +14060,85 @@ sap|sap ns2 btp devops engineer – active ts/sci with polygraph
 spot2nite|software engineer (devops)
 university of phoenix|senior bi analytics engineer
 welltower, inc|senior aws cloud engineer - onsite frisco, tx or nyc
+0df786bd8d01
+0f9ebafa67ce
+12aa3cdd3eb0
+134d2872753b
+14166b943d4f
+153555e7491a
+19cdd2fb2144
+22c779f7f645
+2587b9dbba88
+306d86ec7463
+309569d28569
+31bff8daf604
+332c409e4a42
+35885270b446
+482bb839a76d
+4a471c2b0040
+4dc235824939
+53b7d19073f5
+583ea09b325c
+5bd632eee73e
+67193f78ba7e
+6be743f1c429
+6ebd52757e61
+79aa059471c7
+7b5936018602
+83b6d9730e6b
+86089580f664
+8765275e368a
+8f17c721bfd6
+9cc794f95e24
+9e227b0d5dca
+abc company|senior data engineer
+accenture federal services|data engineer - avanade conversion
+allegion|senior devops engineer
+amazon web services|delivery consultant - devops, aws professional services
+amentum|data engineer, mid
+ampcus inc|databricks engineer
+b5e66a0f9bdb
+b6fbf78ad5a6
+beta technologies|data platform engineer, digital operations
+ccfe59ffec3f
+charter manufacturing|senior data engineer
+clear ballot group|devops engineer
+clout cloud technologies|platform engineer
+dawn security|senior data engineer
+dbce170d261b
+dea5827b4f52
+destination pet, llc|senior data engineer
+diverge health|cloud engineer
+e3dc43622de3
+e810814785f7
+e9f32a88020c
+eca8559843e3
+f62e908f6410
+fanatics|senior software engineer, event data platform (can be remote)
+glowtech lab llc|cloud engineer (ai / cybersecurity)
+hardwoods specialty products|data engineer
+health first|data engineer ii - data engineering
+innovative solutions|cloud engineer- machine learning
+jefferson health|senior platform engineer
+johnson health tech|senior data engineer
+lab angelus, inc.|devops engineer
+logs legal group|senior platform engineer
+nextech solutions llc|cloud platform engineer (seme division)
+northrop grumman|devops engineer (level 2 or 3)
+northrop grumman|software engineer - devops
+prime therapeutics|sr. cloud platform engineer gcp - remote
+purple drive technologies|aws infra cloud engineer
+real chemistry|senior data engineer
+rezilient health|data engineer
+ripple effect|nlm devsecops / platform engineer - ci/cd, dataops & devex
+the new york public library|senior platform engineer, devops
+tiag|data engineer
+trax|devops engineer - pipeline automation
+uniq-ai llc|data engineer, graph and database systems
+university of new england|data engineer
+university of vermont health|expert data engineer
+visa|sr. sw engineer - devops
+wambi|devops engineer
+wambi|devops engineer - contract, remote
+welltower™ inc. (nyse:well)|senior aws cloud engineer - onsite frisco, tx or nyc
+wolters kluwer|product software engineer - cloud sre
