@@ -14218,3 +14218,45 @@ synechron|senior python developer gen ai llm - charlotte, nc
 talenthop|data engineer - avanade conversion
 trubridge|sr. azure devops engineer
 vlink inc|senior devops engineer
+0c8aea7b10cd
+0e885c73f8d1
+1ddeeeb7c6a8
+28c6da2b76b9
+3e9d97fc9117
+3fb90e91dd4d
+5ed121eafd25
+667fac0684bb
+67149df23c27
+6e18ddac735f
+9153cb88e187
+96f31edafeb4
+amazon|senior data engineer, leo telemetry platform
+apriden|java & python developer
+b4140e8ac82e
+base-2 solutions, llc|devops engineer
+c1fe7133c051
+caci international|azure cloud engineer
+cd8b7cf838e9
+d394befd4b0e
+d8febd295d1a
+eaf1ce7ac338
+early warning|senior cloud engineer
+ef04cb48805e
+f69a73a1dea2
+fa6a2036c6b2
+general dynamics information technology|cloud engineer
+lamb weston apac|sr data engineer
+lamb weston|sr data engineer
+leidos|cloud engineer (senior)
+millennium management|equities cloud and ai platform engineer
+millennium management|equities data platform engineer
+mizuho bank|senior data engineer, data & reporting
+neomax|cloud engineer
+njm insurance group|cloud infrastructure developer, senior
+pearson|senior specialist, cloud engineer
+prysmian usa|manufacturing controls & data integration engineer
+revolutional, llc|sr. azure cloud engineer
+revolutional|sr. azure cloud engineer
+scholastic|senior data engineer
+spacex|software engineer (ai data engineering)
+t and t consulting services, inc|data engineer
