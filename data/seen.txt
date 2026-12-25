@@ -14260,3 +14260,29 @@ revolutional|sr. azure cloud engineer
 scholastic|senior data engineer
 spacex|software engineer (ai data engineering)
 t and t consulting services, inc|data engineer
+09ab09fe4a8e
+123e07dc4c83
+3d6082fc144c
+4f04bb040019
+5d9e39407ea7
+90ecbbdf2741
+926e0d943752
+9b8d469c5849
+a3022587c82b
+aef32205a230
+amazon.com|senior data engineer, leo telemetry platform
+b330438ab5de
+bcbcc1ef5ad0
+caddis solutions|senior software engineer – python & java
+caddis solutions|senior systems engineer – devops & storage
+citi|senior python engineer
+deloitte|sr. cloud & cyber data engineer
+ey|government and infrastructure - ai & data - senior data engineer
+f598d6d75ac9
+general dynamics information technology|aws/databricks platform engineer
+mizuho bank|data engineer, client relationship management (crm) solutions
+njm insurance group|cloud platform engineer, senior
+presbyterian healthcare services|databricks engineer - (seeking albuquerque, nm-based candidates)
+quercus biosolutions|ai-first platform engineer - madison or st. louis - engineering role on a team of plant scientists
+sunward|site reliability & ai engineer
+talenthop|intermediate backend engineer (python), ai platform: evaluations
