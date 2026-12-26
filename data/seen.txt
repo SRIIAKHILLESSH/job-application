@@ -14286,3 +14286,41 @@ presbyterian healthcare services|databricks engineer - (seeking albuquerque, nm-
 quercus biosolutions|ai-first platform engineer - madison or st. louis - engineering role on a team of plant scientists
 sunward|site reliability & ai engineer
 talenthop|intermediate backend engineer (python), ai platform: evaluations
+01af9fc400b5
+075205e120d3
+0c0b1dac1a90
+14d16a0b95eb
+30aefdac523e
+3dd99e878854
+4124265cf0c4
+622143018f98
+6684aa0d9447
+6a14f4eb78fb
+709904a60db0
+7106c52ed415
+726f7f0779a1
+7c1d84a2f31a
+8b3906435d0d
+acre blitz|full-stack developer (devops focus)
+art of problem solving|senior devops engineer
+base-2 solutions, llc|platform engineer
+biorce|platform/devops engineer
+c2f27b041057
+c495c95068a6
+calnet|senior devops/openshift engineer– remote position for a u.s citizen with public trust
+capital one|integration engineer 4 - (devops, ci/cd, kubernetes, terraform)
+cdw|sr. data engineer
+clera|clinical data engineer
+cornell fitness centers|software engineer, aws and python - fp2-farm-01
+e22fc481d66d
+e5a87754d8ef
+guidehouse|platform engineer / devsecops engineer
+hader solutions|devops engineer
+mission technologies, a division of hii|devops engineer - $20k sign on bonus - 30406
+murphy oil corporation|sr. asset integrity data engineer
+netrolynx ai|devops engineer
+netrolynx ai|python engineer
+spacex|sr. it site reliability engineer
+strive solutions|devops engineer
+strive solutions|junior devops engineer
+superworq|devops engineer, sr.
