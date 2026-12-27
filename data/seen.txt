@@ -14340,3 +14340,21 @@ sitime|data engineer | 10057
 spot freight|data engineer
 tko|sr. data engineer
 torentify|data engineer (remote opportunity)
+22e148ce7b4b
+369c495a4e36
+5fa8599ce126
+ad2f3e96da34
+communitech recruitment group|senior software engineer | java or python | boston | investment bank | $125,000–$160,000 | on-site
+conexess group|sr. cloud platform engineer
+d20017e4361d
+d2713016af7c
+e3dbabda9af8
+ed399ba23d49
+fdbc8b7615bd
+first street|senior data engineer
+general dynamics information technology|devsecops mission platform engineer
+greystar|associate analytics engineer
+hill's pet nutrition|data engineer-wearables & iot analytics
+knowledge builders inc|hbits-08-15212-cloud engineer-expert
+the wonderful company|cloud infrastructure engineer ii (azure)
+zoll cardiac management solutions|operations data engineer (on site only)
