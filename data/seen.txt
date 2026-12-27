@@ -14358,3 +14358,25 @@ hill's pet nutrition|data engineer-wearables & iot analytics
 knowledge builders inc|hbits-08-15212-cloud engineer-expert
 the wonderful company|cloud infrastructure engineer ii (azure)
 zoll cardiac management solutions|operations data engineer (on site only)
+17b38f2bb539
+208615732f89
+583c250a8b39
+765d3f266b27
+a88bd1c8dc81
+aae2991565c8
+brown & brown|senior azure devops & cloud platform engineer
+d89e173d91cb
+de4e7b8e7c08
+deloitte|data engineer-consultant- ai&e
+domino's|senior data engineer
+eb37f6f39e36
+f0ad7868962c
+ff5c3735cd05
+gyga force|data engineer
+lockton|devops engineer
+mastercard|senior platform engineer
+mattel, inc.|senior platform engineer, cloud infrastructure & live services - mattel digital studio
+sierra space|software engineer ii - devops/devsecops
+success academy charter schools|leader, cloud engineering
+technet|senior devops engineer - houston
+torentify|data engineer ii, ai native
