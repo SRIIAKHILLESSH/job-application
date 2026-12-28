@@ -14380,3 +14380,47 @@ sierra space|software engineer ii - devops/devsecops
 success academy charter schools|leader, cloud engineering
 technet|senior devops engineer - houston
 torentify|data engineer ii, ai native
+01a11fbcfe4f
+04cda74e6d89
+3252a6578208
+3c2c9a3e3a83
+4562f4a2689a
+6b79d9a007fb
+7c088a52ebac
+7cc75c260a29
+8702e5708fed
+921aef887f92
+9b6ff8b65f03
+a1ce1ea64e3b
+a588faebaaef
+anduril industries|analytics engineer, hardware test
+b813603cf107
+banc of california|data platform engineer
+basepoint group inc.|associate, data engineer
+burtch works|senior data engineer
+c0e5bf4f7814
+clickhouse|senior cloud platform engineer - control plane
+comcast|data engineer 3 - data analytics & business intelligence
+compass|senior data engineer ii
+d3a2cca6c8e4
+df1a8dc34f92
+e1e933fac9d3
+e1f6fd556626
+e8cad5f9ced2
+f0a9a1f83a85
+f9105b6eea37
+guidehouse|full stack developer with cloud and devops experience
+kainos innovative solutions|sr. full stack python developer aws & databricks
+link logistics|data engineer
+mastercard|senior data engineer
+meta|data engineer, meta superintelligence labs
+microsoft|azure cloud infrastructure engineer
+mytra|senior data engineer
+partner forces|data engineer
+remote hunter|senior data engineer
+smithers group|senior data engineer
+surescripts|senior cloud data engineer - gcp
+thomson reuters|data engineer
+thought logic consulting|consultant, data engineer- atlanta
+torentify|ai cloud engineer, sr.
+torentify|data engineer - remotedata engineer - remote
