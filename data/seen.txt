@@ -14424,3 +14424,53 @@ thomson reuters|data engineer
 thought logic consulting|consultant, data engineer- atlanta
 torentify|ai cloud engineer, sr.
 torentify|data engineer - remotedata engineer - remote
+08cfa93acf2d
+2df93ba72d37
+33fe3401f247
+3e17b7188ab0
+42b561962fc9
+45ccd3a3a922
+4def8eda6d26
+5076f8c60862
+598607f919aa
+5a066e7a8b8f
+6c03d78f51e3
+7ebf2f8cc800
+8aa11c478c6f
+8deb3c767b4e
+8e0f8231e57c
+a7c423dac026
+ad6944c88175
+avelo airlines|data engineer
+azz inc.|ms fabric data engineer
+b1d65fae8f8e
+bda2eb0381d3
+booz allen hamilton|cyber data engineer
+c8f8d6a12f5a
+cloudwave inc|software engineer (python / aws)
+columbia university|data engineer
+comcast|senior cloud platform engineer
+connexus credit union|business intelligence data engineer
+d-wave|senior devops developer [679]
+dc479f138f6a
+e0dc334d66c8
+e16ac03c734b
+e2e75c92a908
+f7d3d56f6b95
+glaukos|sr. devops engineer
+halvik|junior data engineer – databricks / aws
+ivorycloud|database administrator and data engineer (u.s. citizenship required/remote)
+ivorycloud|site reliability and linux engineer (u.s. citizenship required/remote/
+johns hopkins health system|data engineer ii- healthcare
+ltm limited|sre
+medical mutual of ohio|data engineer
+medical mutual|data engineer
+novarid analytics group|data engineer instructor
+oklahoma state regents for higher education|data engineer i (sas)
+r4 it solutions|devops/security engineer
+rendr|system cloud engineer
+sentry|platform engineer (hybrid work model)
+slickdevs.com|devops engineer
+startekk inc|enterprise cloud engineer
+strategic operational solutions|cloud platform engineer
+vysystems|senior python developer(agentic ai & automation)
