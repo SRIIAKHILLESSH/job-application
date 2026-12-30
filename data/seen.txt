@@ -14702,3 +14702,33 @@ tetrad digital integrity llc|cloud engineer
 the fresh market|data engineer ii
 verkada|analytics engineer
 vivsoft technologies|senior data engineer
+01672d6275af
+0c33191924c7
+1155fe2fe497
+23e5fc71111e
+31bc3e68a7d1
+3acd6069dae9
+4575724beb69
+45dc81cebe18
+490f0f061aa0
+79bebd9bee68
+8532c3f3825b
+9178a172e963
+9c8157f68821
+ae1219b86511
+c96376200d35
+digital harbor, inc.|devops engineer
+dnd technologies llc|senior aws platform and devops engineer
+falcata|devops engineer ii
+fidelity investments|senior devops engineer
+ltm|sr. data engineer
+maagsoft inc.|data engineer
+modus21|cloud engineer
+omniscius consulting|cloud platform engineer
+radix engenharia e software|industrial data engineer (pi system)
+sdh systems llc|python developer
+syncreon consulting|linux devops engineer - debugging experience is required
+the cigna group|senior analytics engineer- curascript -hybrid
+university of maryland global campus|senior engineer data enablement & management (redshift/databricks)
+usp|senior data engineer - remote
+zachary piper solutions|senior aws cloud engineer- (top secret clearance required)
