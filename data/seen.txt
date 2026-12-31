@@ -14820,3 +14820,25 @@ vanderbilt health|term data engineer
 vidha it solutions llc|sr data engineer - level 2
 xcelerate solutions|machine learning ops/data platform engineer - secret (remote)
 zachary piper solutions|databricks engineer
+0aab158c8f18
+12f883653d51
+173c2ee435cc
+2b6588f516f2
+3d1dc4d18a27
+3f0f3814bc5b
+4f4bb644bbcd
+7aa851c09fba
+aabf40d6a7e9
+amazon web services (aws)|data engineer, aws product bi
+ascendiun|devops engineer, senior
+db0d00726810
+digiflight, inc.|devops engineer
+e7a0eaaafe36
+gartner|software engineer – applied ai (python)
+helsing|software engineer, platform engineering
+indev|databricks engineer (full-stack data & analytics) w/ active top-secret or dhs clearance
+invictus international consulting, llc|data engineer - software prototyping
+mass general brigham payroll, inc|data engineer
+regions financial|data engineer
+technuf llc|senior devops/openshift engineer
+white sky technologies llc|senior devops cloud engineer- georgia
