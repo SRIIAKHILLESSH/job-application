@@ -14870,3 +14870,19 @@ ryan companies us, inc.|senior data engineer
 spacex|data engineer, ground network engineering (gateway)
 ust|senior pyspark developer / aws data engineer
 wipro|sr. snowflake data engineer
+2f69f107edbf
+562116cdc671
+823ddbb8ceac
+84.51˚|senior data engineer (p4364) (p1459)
+908814cd123b
+bc8cd42455ba
+c949ebedb3ec
+cedars-sinai|senior cloud infrastructure engineer - hybrid
+data surge|senior data engineer - databricks
+e2d695b9fabf
+e4b3695c4a12
+equivant|devops engineer (aws & sql)
+general dynamics information technology|cloud native platform engineer - ts/sci with polygraph
+hca healthcare|analytics engineer ii
+osaic|analytics engineer, highland capital brokerage
+parsons|cloud engineer
